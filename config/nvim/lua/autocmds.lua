@@ -8,7 +8,7 @@ function autocmd(event, pattern, callback)
 end
 
 autocmd("TextYankPost", nil, function()
-  vim.highlight.on_yank({ higroup = "Search", timeout = 200 })
+  vim.hl.hl_op({ higroup = "Search", timeout = 200 })
 end)
 
 -- If last cursor position still exist then go to it.
